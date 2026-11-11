@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 int main(){
-    cout<<"ENTER DECIMAL NUMBER: ";
+    cout<<"ENTER NATURAL NUMBER: ";
     int d;
     cin>>d;
     int r=0;
