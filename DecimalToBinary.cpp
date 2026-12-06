@@ -6,12 +6,12 @@ int main(){
     cin>>d;
     int r=0;
     int pow=1;
+    cout<<d;
     while(d>0){
         r=r+d%2*pow;
         d=d/2;
         pow=pow*10;
-        cout<<"S";
     }
-    cout<<d<<" IN BINARY: "<<r;
+    cout<<" IN BINARY: "<<r;
     return 0;
 }
